@@ -2,9 +2,9 @@
 
 원문의 의미와 기술적 내용을 보존하며 한국어를 작성·교정하는 AI 에이전트 스킬입니다. 문서 작성, 번역, 요약과 상세 문장 교정에 사용합니다.
 
-- 버전: **1.0.8**
+- 버전: **1.0.9**
 - 스킬 이름: `korean-writing`
-- 라이선스: [MIT](LICENSE)
+- 라이선스: [CC BY-NC-ND 4.0](LICENSE)
 
 ## 주요 기능
 
@@ -31,10 +31,10 @@
 
 ### Codex의 프로젝트별 설치
 
-사용할 프로젝트의 루트에서 다음 명령으로 `v1.0.8`을 설치할 수 있습니다. Git이 필요하며, 설치 대상 폴더가 이미 있는 경우에는 기존 내용을 먼저 확인합니다.
+사용할 프로젝트의 루트에서 다음 명령으로 `v1.0.9`를 설치할 수 있습니다. Git이 필요하며, 설치 대상 폴더가 이미 있는 경우에는 기존 내용을 먼저 확인합니다.
 
 ```sh
-git clone --branch v1.0.8 --depth 1 https://github.com/zeri-k/korean-writing-skill.git .agents/skills/korean-writing
+git clone --branch v1.0.9 --depth 1 https://github.com/zeri-k/korean-writing-skill.git .agents/skills/korean-writing
 ```
 
 설치 결과는 다음과 같습니다.
@@ -93,4 +93,8 @@ $korean-writing
 
 ## 라이선스
 
-[MIT License](LICENSE)를 적용합니다.
+zeri-k가 저작권을 보유한 스킬 지침, 참조 문서, 예시와 평가 자료에는 [CC BY-NC-ND 4.0](LICENSE)을 적용합니다. 비영리 목적으로 스킬을 내려받아 설치하고 사용할 수 있습니다. 저작자와 원본 프로젝트, 라이선스 링크를 표시하는 등 이용 조건을 지키면 원본을 비영리 목적으로 공유할 수 있습니다. 비영리 목적의 수정본 작성은 허용하며, 수정본을 공유하거나 스킬을 영리 목적으로 이용하려면 별도의 허락이 필요합니다.
+
+스킬로 작성·교정한 독립적인 문서에는 해당 문서의 이용 조건이 적용됩니다. 그 문서에 스킬 원문이나 예시를 복제해 수록한 부분은 해당 자료의 이용 조건을 따릅니다.
+
+새 라이선스는 `1.0.9`부터 적용합니다. [v1.0.8의 MIT 라이선스](https://github.com/zeri-k/korean-writing-skill/blob/deb0462f926a8cb00442bb40f5ac742b1a369895/LICENSE)를 비롯해 이미 배포한 판본에는 배포 당시의 조건이 계속 적용됩니다.
